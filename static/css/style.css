@@ -1,0 +1,56 @@
+
+/* Main application */
+.stApp {
+    background-color: #f5f7fb;
+    color: #1e293b;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Main heading */
+h1 {
+    color: #172554;
+    font-weight: 800;
+}
+
+/* Section headings */
+h2, h3 {
+    color: #1e3a8a;
+    font-weight: 700;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #ffffff;
+    border-right: 1px solid #e2e8f0;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #2563eb;
+    color: white;
+    border-radius: 9px;
+    border: none;
+    padding: 10px 22px;
+    font-weight: 600;
+}
+
+.stButton > button:hover {
+    background-color: #1d4ed8;
+    color: white;
+    border: none;
+}
+
+/* Dataframe */
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+}
